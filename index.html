@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Naillix | AI nail scans, scan history and doctor consultations</title>
+  <meta name="description" content="Take a nail photo, review AI guidance and keep a history of changes. Naillix also helps you find a doctor. AI guidance, not a medical diagnosis.">
+  <meta name="theme-color" content="#ffffff">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Roboto:wght@400;500&display=swap">
+
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- 01 · Floating navigation -->
+  <header class="site-header">
+    <nav class="nav" aria-label="Main">
+      <a class="nav__brand" href="#top" aria-label="Naillix home">
+        <picture>
+          <source media="(min-width: 768px)" srcset="assets/logo-large.svg">
+          <img src="assets/logo-small.svg" alt="Naillix" width="85" height="24">
+        </picture>
+      </a>
+      <ul class="nav__links t-label-md">
+        <li><a href="#top" data-spy="top" aria-current="true">Overview</a></li>
+        <li><a href="#how-it-works" data-spy="how-it-works">How it works</a></li>
+        <li><a href="#care-options" data-spy="care-options">Care options</a></li>
+        <li><a href="#faqs" data-spy="faqs">FAQs</a></li>
+      </ul>
+      <a class="btn btn--primary nav__cta" href="#" data-link="scan">Start a nail scan</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- 02 · Hero -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__message">
+        <p class="tag t-label-sm">AI nail scans</p>
+        <h1 id="hero-title" class="t-display">
+          <span class="line">Check your</span>
+          <span class="line">nail health</span>
+        </h1>
+        <p class="hero__lead t-body-lg">Take a nail photo, review AI guidance and keep a history of changes. Naillix also helps you find a doctor.</p>
+        <div class="hero__action">
+          <a class="btn btn--primary" href="#" data-link="scan">Start a nail scan</a>
+          <p class="t-body-sm text-secondary">AI guidance, not a medical diagnosis.</p>
+        </div>
+      </div>
+
+      <div class="preview" role="group" aria-label="Illustrative product preview">
+        <p class="preview__title t-label-lg">AI scan preview</p>
+        <p class="preview__note t-caption">Sample result</p>
+
+        <div class="preview__art" aria-hidden="true">
+          <div class="art">
+            <div class="art__canvas">
+              <div class="art__piece art__piece--hand">
+                <div class="art__img art__img--hand">
+                  <picture>
+                    <source media="(min-width: 768px)" srcset="assets/web-hand.svg">
+                    <img src="assets/mob-hand.svg" alt="">
+                  </picture>
+                </div>
+              </div>
+              <div class="art__piece art__piece--focus">
+                <div class="art__img art__img--focus">
+                  <picture>
+                    <source media="(min-width: 768px)" srcset="assets/web-scan-focus.svg">
+                    <img src="assets/mob-scan-focus.svg" alt="">
+                  </picture>
+                </div>
+              </div>
+              <div class="art__accents">
+                <picture>
+                  <source media="(min-width: 768px)" srcset="assets/web-accents.svg">
+                  <img src="assets/mob-accents.svg" alt="">
+                </picture>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="preview__guidance">
+          <div class="guidance__status">
+            <p class="guidance__title t-h5 capitalize">Scan result</p>
+            <p class="guidance__example t-caption text-secondary">Example</p>
+          </div>
+          <article class="result-card">
+            <div class="result-card__top">
+              <span class="badge badge--warning t-label-sm">
+                <img class="badge__dot" src="assets/dot.svg" alt="" width="6" height="6">
+                Monitor
+              </span>
+              <span class="t-caption text-tertiary">AI result</span>
+            </div>
+            <h3 class="t-h5 capitalize">Keep an eye on this nail</h3>
+            <p class="t-body-sm text-secondary">Save this scan to compare changes over time. Ask a doctor if you have concerns.</p>
+          </article>
+        </div>
+
+        <p class="preview__chip t-body-sm">Save to your scan history</p>
+      </div>
+    </section>
+
+    <!-- 03 · Product promise -->
+    <section class="promise t-label-lg" aria-label="What Naillix includes">
+      <p>AI scans</p>
+      <p>Scan history</p>
+      <p>Doctor consultations</p>
+    </section>
+
+    <!-- 04 · Benefits -->
+    <section id="features" class="section section--surface" aria-labelledby="features-title">
+      <div class="section__inner">
+        <header class="section-head">
+          <div class="section-head__title">
+            <p class="eyebrow t-label-sm">Features</p>
+            <h2 id="features-title" class="t-h2 capitalize">What Naillix offers</h2>
+          </div>
+          <p class="section-head__aside t-body-md text-secondary">Scan a nail, save the result and find a doctor if you want a professional opinion.</p>
+        </header>
+
+        <div class="benefits">
+          <article class="card card--subtle">
+            <p class="eyebrow t-label-sm">01 / Scan</p>
+            <h3 class="t-h4 capitalize">Scan a nail</h3>
+            <p class="t-body-md text-secondary">Take a photo to get AI guidance on visible nail changes.</p>
+            <p class="card__chip t-body-sm">Photo based scan</p>
+          </article>
+          <article class="card card--canvas">
+            <p class="eyebrow t-label-sm">02 / Track</p>
+            <h3 class="t-h4 capitalize">Track changes</h3>
+            <p class="t-body-md text-secondary">Save each scan to compare how your nail looks over time.</p>
+            <p class="card__chip t-body-sm">Saved scan history</p>
+          </article>
+          <article class="card card--accent">
+            <p class="eyebrow t-label-sm">03 / Consult</p>
+            <h3 class="t-h4 capitalize">Find a doctor</h3>
+            <p class="t-body-md text-secondary">Bring your scan history and questions to a consultation.</p>
+            <p class="card__chip t-body-sm">Doctor consultations</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 · How it works -->
+    <section id="how-it-works" class="section section--canvas" aria-labelledby="how-title">
+      <div class="section__inner">
+        <header class="section-head section-head--how">
+          <div class="section-head__title">
+            <p class="eyebrow t-label-sm">How it works</p>
+            <h2 id="how-title" class="t-h2 capitalize">How to scan a nail</h2>
+          </div>
+          <p class="section-head__aside t-body-md text-secondary">You can save the result or discuss it with a doctor.</p>
+        </header>
+
+        <ol class="steps">
+          <li class="step">
+            <span class="step__num step__num--subtle t-label-lg" aria-hidden="true">01</span>
+            <h3 class="t-h4 capitalize">Take a clear photo</h3>
+            <p class="t-body-md text-secondary">Use good light and keep your nail in focus.</p>
+          </li>
+          <li class="step">
+            <span class="step__num step__num--accent t-label-lg" aria-hidden="true">02</span>
+            <h3 class="t-h4 capitalize">Review the result</h3>
+            <p class="t-body-md text-secondary">Read the AI guidance and save the scan to your history.</p>
+          </li>
+          <li class="step">
+            <span class="step__num step__num--subtle t-label-lg" aria-hidden="true">03</span>
+            <h3 class="t-h4 capitalize">Save or consult</h3>
+            <p class="t-body-md text-secondary">Keep tracking or connect with a doctor for a professional opinion.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 06 · Tagline reveal -->
+    <section class="tagline" aria-labelledby="tagline-title">
+      <p class="eyebrow t-label-sm">Follow up</p>
+      <h2 id="tagline-title" class="t-h1 capitalize tagline__title">
+        <span class="line">Track changes.</span>
+        <span class="line text-brand">Talk to a doctor.</span>
+      </h2>
+      <p class="tagline__text t-body-md text-secondary">Use your scan history to show what has changed.</p>
+    </section>
+
+    <!-- 07 · Care options -->
+    <section id="care-options" class="section section--surface" aria-labelledby="care-title">
+      <div class="section__inner">
+        <header class="section-head">
+          <div class="section-head__title">
+            <p class="eyebrow t-label-sm">Scans and consultations</p>
+            <h2 id="care-title" class="t-h2 capitalize">Care options</h2>
+          </div>
+          <p class="section-head__aside t-body-md text-secondary">Choose an AI scan or speak with a doctor.</p>
+        </header>
+
+        <div class="care">
+          <article class="card card--canvas card--care">
+            <p class="eyebrow t-label-sm">01 / AI scan</p>
+            <h3 class="t-h2 capitalize">Scan and track</h3>
+            <p class="t-body-md text-secondary">Take a photo, review the AI guidance and save the scan to your history.</p>
+            <a class="btn btn--primary" href="#" data-link="scan">Start a nail scan</a>
+          </article>
+          <article class="card card--subtle card--care">
+            <p class="eyebrow t-label-sm">02 / Consultation</p>
+            <h3 class="t-h2 capitalize">Consult a doctor</h3>
+            <p class="t-body-md text-secondary">Find a doctor and bring your scan history, concerns and questions into the conversation.</p>
+            <a class="btn btn--secondary" href="#" data-link="doctors">Find a doctor</a>
+          </article>
+        </div>
+
+        <p class="t-body-sm text-secondary">AI guidance supports awareness. A qualified clinician provides diagnosis and treatment.</p>
+      </div>
+    </section>
+
+    <!-- 08 · Frequently asked questions -->
+    <section id="faqs" class="section section--canvas" aria-labelledby="faq-title">
+      <div class="section__inner section__inner--faq">
+        <header class="faq-head">
+          <p class="eyebrow t-label-sm">Help</p>
+          <h2 id="faq-title" class="t-h2 capitalize">Frequently asked questions</h2>
+        </header>
+
+        <div class="faq">
+          <article class="faq__item">
+            <h3 class="t-h4 capitalize">What is Naillix?</h3>
+            <p class="t-body-md text-secondary">Naillix brings AI nail scans, a visual scan history and doctor consultations into one place.</p>
+          </article>
+          <article class="faq__item">
+            <h3 class="t-h4 capitalize">Does a scan give me a diagnosis?</h3>
+            <p class="t-body-md text-secondary">No. AI guidance is not a diagnosis and cannot replace a clinical assessment, testing or treatment.</p>
+          </article>
+          <article class="faq__item">
+            <h3 class="t-h4 capitalize">How should I take my photo?</h3>
+            <p class="t-body-md text-secondary">Use good light, keep the nail in focus and avoid filters. A clear photo gives the scan a better starting point.</p>
+          </article>
+          <article class="faq__item">
+            <h3 class="t-h4 capitalize">What if a change worries me?</h3>
+            <p class="t-body-md text-secondary">Do not use an app result to rule out a concern. Speak with a clinician about new, persistent or painful changes.</p>
+          </article>
+          <article class="faq__item">
+            <h3 class="t-h4 capitalize">Can I speak with a doctor?</h3>
+            <p class="t-body-md text-secondary">Naillix includes doctor discovery and consultation options, so you can seek a professional opinion.</p>
+          </article>
+          <article class="faq__item">
+            <h3 class="t-h4 capitalize">Can I revisit my earlier scans?</h3>
+            <p class="t-body-md text-secondary">Your scan history keeps past scans together, helping you revisit changes and prepare for a consultation.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 09 · Final call to action -->
+    <section class="final" aria-labelledby="final-title">
+      <div class="final__card">
+        <div class="final__message">
+          <p class="eyebrow t-label-sm">AI nail scan</p>
+          <h2 id="final-title" class="t-h2 capitalize">
+            <span class="line">Ready to scan</span>
+            <span class="line">your nail?</span>
+          </h2>
+        </div>
+        <div class="final__action">
+          <a class="btn btn--accent" href="#" data-link="scan">Start a nail scan</a>
+          <p class="t-body-sm text-secondary">AI scans do not replace medical care.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 10 · Footer -->
+  <footer class="footer">
+    <div class="footer__links">
+      <div class="footer__brand">
+        <a href="#top" aria-label="Naillix home">
+          <picture>
+            <source media="(min-width: 768px)" srcset="assets/logo-medium.svg">
+            <img src="assets/logo-small.svg" alt="Naillix" width="85" height="24">
+          </picture>
+        </a>
+        <p class="t-body-sm text-secondary">Nail scans, history and consultations.</p>
+      </div>
+
+      <div class="footer__cols t-label-md">
+        <nav class="footer__col" aria-label="Explore">
+          <p class="t-label-lg">Explore</p>
+          <a href="#how-it-works">How it works</a>
+          <a href="#care-options">Care options</a>
+          <a href="#faqs">FAQs</a>
+        </nav>
+        <nav class="footer__col" aria-label="Legal">
+          <p class="t-label-lg">Legal</p>
+          <a href="#" data-link="privacy">Privacy policy</a>
+          <a href="#" data-link="terms">Terms of use</a>
+        </nav>
+      </div>
+    </div>
+
+    <div class="footer__notice text-secondary">
+      <p class="t-caption">&copy; Naillix</p>
+      <p class="t-body-sm">
+        <span class="line">Naillix provides informational guidance, not a medical diagnosis.</span>
+        <span class="line">For urgent symptoms, seek appropriate medical care.</span>
+      </p>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

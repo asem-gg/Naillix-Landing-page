@@ -1,0 +1,118 @@
+/* Naillix design tokens
+   Source: Naillix Design System (Figma) variables. Names mirror the Figma variables
+   (color/text/brand -> --color-text-brand) so values can be re-synced one to one.
+   Typography follows the Mobile / Tablet / Desktop modes of the "Typography" collection. */
+
+:root {
+  /* Color: Light mode */
+  --color-bg-surface: #ffffff;
+  --color-bg-surface-raised: #ffffff;
+  --color-bg-canvas: #f6f9fc;
+  --color-border-default: #dde5ee;
+
+  --color-primary-default: #1f74dc;
+  --color-primary-subtle: #eaf4ff;
+  --color-accent-default: #ffcb1f;
+  --color-accent-subtle: #fffbea;
+  --color-warning-subtle: #fff1e5;
+
+  --color-text-primary: #121a28;
+  --color-text-secondary: #4b5a6d;
+  --color-text-tertiary: #5f6f82;
+  --color-text-brand: #1659b8;
+  --color-text-on-primary: #ffffff;
+  --color-text-on-accent: #121a28;
+  --color-text-warning: #964808;
+
+  --color-shadow-key: rgba(10, 37, 71, 0.1);
+  --color-shadow-ambient: rgba(10, 37, 71, 0.05);
+
+  /* Spacing */
+  --spacing-none: 0px;
+  --spacing-xs: 8px;
+  --spacing-sm: 16px;
+  --spacing-md: 24px;
+  --spacing-lg: 32px;
+  --spacing-xl: 40px;
+  --spacing-2xl: 48px;
+  --spacing-3xl: 64px;
+  --spacing-4xl: 80px;
+
+  /* Radius */
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-full: 9999px;
+
+  /* Sizing */
+  --size-control-md: 48px;
+
+  /* Font families */
+  --font-family-heading: "Montserrat", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-family-body: "Roboto", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  /* Typography: Mobile mode (default) */
+  --font-size-display: 36px;
+  --font-line-height-display: 44px;
+  --font-size-h1: 32px;
+  --font-line-height-h1: 40px;
+  --font-size-h2: 28px;
+  --font-line-height-h2: 36px;
+  --font-size-h4: 20px;
+  --font-line-height-h4: 24px;
+  --font-size-h5: 16px;
+  --font-line-height-h5: 24px;
+  --font-size-body-lg: 18px;
+  --font-line-height-body-lg: 28px;
+  --font-size-body-md: 16px;
+  --font-line-height-body-md: 24px;
+  --font-size-body-sm: 14px;
+  --font-line-height-body-sm: 20px;
+  --font-size-label-lg: 16px;
+  --font-line-height-label-lg: 24px;
+  --font-size-label-md: 14px;
+  --font-line-height-label-md: 20px;
+  --font-size-label-sm: 12px;
+  --font-line-height-label-sm: 16px;
+  --font-size-caption: 12px;
+  --font-line-height-caption: 16px;
+
+  /* Page rhythm (layout, not part of the DS variables) */
+  --page-max: 1440px;
+  --page-pad-x: var(--spacing-md);
+  --section-pad-y: var(--spacing-2xl);
+  --nav-offset: 96px;
+}
+
+/* Typography: Tablet mode */
+@media (min-width: 768px) {
+  :root {
+    --font-size-display: 48px;
+    --font-line-height-display: 56px;
+    --font-size-h1: 40px;
+    --font-line-height-h1: 48px;
+    --font-size-h2: 32px;
+    --font-line-height-h2: 40px;
+
+    --page-pad-x: var(--spacing-xl);
+    --section-pad-y: var(--spacing-3xl);
+    --nav-offset: 112px;
+  }
+}
+
+/* Typography: Desktop mode */
+@media (min-width: 1200px) {
+  :root {
+    --font-size-display: 64px;
+    --font-line-height-display: 72px;
+    --font-size-h1: 48px;
+    --font-line-height-h1: 56px;
+    --font-size-h2: 40px;
+    --font-line-height-h2: 48px;
+    --font-size-h4: 24px;
+    --font-line-height-h4: 32px;
+
+    --page-pad-x: var(--spacing-4xl);
+    --section-pad-y: var(--spacing-4xl);
+  }
+}
