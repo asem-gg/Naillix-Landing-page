@@ -363,6 +363,20 @@ a {
 /* The artwork is drawn on a 672 x 515.2 canvas that is 140% of the visible frame,
    offset by -20% / -28.26%. The exported hand and scan-focus SVGs already contain the
    -35deg rotation, so they are placed at their natural size with no CSS rotate. */
+/* Below 768px the illustration keeps the 342px frame width from the mobile design and is
+   centred, so on wider phones the hand never grows down into the result card. */
+@media (max-width: 767.98px) {
+  .preview__art {
+    display: flex;
+    justify-content: center;
+  }
+
+  .art {
+    flex: none;
+    width: min(100%, 342px);
+  }
+}
+
 .art__canvas {
   position: absolute;
   left: -20%;
