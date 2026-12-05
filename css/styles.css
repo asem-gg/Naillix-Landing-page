@@ -350,6 +350,7 @@ a {
 .preview__art {
   position: relative;
   height: 304px;
+  margin-inline: calc(var(--spacing-sm) * -1); /* illustration runs edge to edge in the mobile card */
   overflow: hidden;
 }
 
@@ -360,7 +361,8 @@ a {
 }
 
 /* The artwork is drawn on a 672 x 515.2 canvas that is 140% of the visible frame,
-   offset by -20% / -28.26%. Rotated pieces are placed as percentages of that canvas. */
+   offset by -20% / -28.26%. The exported hand and scan-focus SVGs already contain the
+   -35deg rotation, so each piece is placed by the bounding box Figma reports (no CSS rotate). */
 .art__canvas {
   position: absolute;
   left: -20%;
@@ -371,21 +373,14 @@ a {
 
 .art__piece {
   position: absolute;
-  transform: rotate(-35deg);
 }
 
 .art__piece--hand {
-  left: 31.666%;
-  top: 25.661%;
-  width: 31.137%;
-  height: 62.769%;
+  inset: 19.69% 26.21% 5.6% 20.68%;
 }
 
 .art__piece--focus {
-  left: 32.737%;
-  top: 28.77%;
-  width: 6.456%;
-  height: 9.779%;
+  inset: 27.24% 59.24% 59.92% 31.17%;
 }
 
 .art__img {
@@ -515,7 +510,7 @@ a {
 
   .preview__title { left: 5%; top: 3.9474%; width: 50%; }
   .preview__note { left: 71.25%; top: 5.2632%; width: 25%; margin: 0; }
-  .preview__art { left: 12.5%; top: 11.8421%; width: 75%; height: auto; aspect-ratio: 480 / 368; overflow: hidden; }
+  .preview__art { left: 12.5%; top: 11.8421%; width: 75%; height: auto; margin: 0; aspect-ratio: 480 / 368; overflow: hidden; }
 
   .preview__guidance {
     left: 5%;
