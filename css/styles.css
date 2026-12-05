@@ -362,7 +362,7 @@ a {
 
 /* The artwork is drawn on a 672 x 515.2 canvas that is 140% of the visible frame,
    offset by -20% / -28.26%. The exported hand and scan-focus SVGs already contain the
-   -35deg rotation, so each piece is placed by the bounding box Figma reports (no CSS rotate). */
+   -35deg rotation, so they are placed at their natural size with no CSS rotate. */
 .art__canvas {
   position: absolute;
   left: -20%;
@@ -376,19 +376,25 @@ a {
 }
 
 .art__piece--hand {
-  inset: 19.69% 26.21% 5.6% 20.68%;
+  /* the hand SVG is shown at its natural size (357 x 368 on the 672 canvas) */
+  left: 20.68%;
+  top: 20.19%;
+  width: 53.12%;
 }
 
 .art__piece--focus {
-  inset: 27.24% 59.24% 59.92% 31.17%;
+  /* natural size 65 x 67 on the 672 canvas */
+  left: 31.17%;
+  top: 27.24%;
+  width: 9.67%;
 }
 
 .art__img {
   position: absolute;
 }
 
-.art__img--hand { inset: -0.37% -0.57%; }
-.art__img--focus { inset: -1.94% -2.26%; }
+.art__img--hand,
+.art__img--focus { position: static; }
 
 .art__img img,
 .art__accents img {
@@ -397,6 +403,14 @@ a {
   display: block;
   width: 100%;
   height: 100%;
+}
+
+/* hand and scan-focus keep their own aspect ratio (web and mobile exports differ) */
+.art__img--hand img,
+.art__img--focus img {
+  position: static;
+  width: 100%;
+  height: auto;
 }
 
 .art__accents {
